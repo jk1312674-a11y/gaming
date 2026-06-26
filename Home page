@@ -1,0 +1,50 @@
+/* style.css */
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    width: 100%;
+    background-color: black;
+    color: aliceblue;
+    border: 50px;
+    border: 50px;
+    border-color: black;
+    height: 20vh;
+    box-shadow: 10% 10% 10px 10px rgb(255, 255, 255);
+}
+.nav{
+    display: flex;
+    gap: 70px;
+    align-content: center;
+    justify-content: center;
+    padding-left: 25%;
+    padding-top: 4%;
+}
+.nav a{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 18px;
+}
+.nav a:hover{
+    color:aqua;
+}  
+.header_img{
+    width: auto;
+    height: 19vh;
+    display: block;
+    margin-left: 2%;
+    margin-top: -10vh;
+    border-radius: 50%;
+}
+.main_bg{
+    box-shadow: 15%;
+    width: 100%;
+    height: auto;
+
+}
+.responsive_img{
+    max-width: 100%;
+    max-height: auto;
+    display: block;
+}
